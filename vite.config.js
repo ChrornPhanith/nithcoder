@@ -32,5 +32,6 @@ export default defineConfig({
     },
   },
   plugins: [react(), tailwindcss()],
-  base : "./portfolio/",
+  base: '/nithcoderinfor/',
+  
 })
