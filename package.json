@@ -1,5 +1,5 @@
 {
-  "homepage": "https://ChrornPhanith.github.io/nithportfolio",
+  "homepage": "https://ChrornPhanith.github.io/portfolio",
   "name": "portfolio",
   "private": true,
   "version": "0.0.0",
@@ -11,6 +11,7 @@
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview"
+    
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.1.10",
