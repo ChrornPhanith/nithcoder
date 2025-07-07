@@ -82,7 +82,7 @@ const Hero = () => {
               <motion.a
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                href="/portfolio/public/ChrornPhanith_CV.pdf" // This points to public/ChrornPhanith_CV.pdf
+                href="/public/ChrornPhanith_CV.pdf" // This points to public/ChrornPhanith_CV.pdf
                 download="ChrornPhanith_CV.pdf" // This sets the downloaded filename
                 className="flex items-center gap-2 border border-cyan-400 text-cyan-400 px-6 py-3 rounded-lg font-medium hover:bg-cyan-400/10 transition-all"
               >
@@ -149,4 +149,4 @@ const Hero = () => {
   )
 }
 
-export default Hero
+export default Hero;
