@@ -1,7 +1,8 @@
-import { motion } from 'framer-motion'
-import { FaGithub, FaLinkedin, FaFacebook, FaTelegram, FaFileDownload } from 'react-icons/fa'
-import { HiOutlineMail } from 'react-icons/hi'
-import { useEffect, useState } from 'react'
+import { motion } from 'framer-motion';
+import { FaGithub, FaLinkedin, FaFacebook, FaTelegram, FaFileDownload } from 'react-icons/fa';
+import { useEffect, useState } from 'react';
+
+
 
 
 const Hero = () => {
@@ -81,11 +82,11 @@ const Hero = () => {
               <motion.a
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                href="/Resume.pdf"  // This points to public/Resume.pdf
-                download="ChrornPhanith_Resume.pdf"  // This sets the downloaded filename
+                href="/nithportfolio/public/ChrornPhanith_CV.pdf" // This points to public/ChrornPhanith_CV.pdf
+                download="ChrornPhanith_CV.pdf" // This sets the downloaded filename
                 className="flex items-center gap-2 border border-cyan-400 text-cyan-400 px-6 py-3 rounded-lg font-medium hover:bg-cyan-400/10 transition-all"
               >
-                <FaFileDownload /> Download Resume
+                <FaFileDownload /> Download CV
               </motion.a>
             </div>
           </motion.div>
