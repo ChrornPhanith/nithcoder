@@ -6,7 +6,7 @@ const Footer = () => {
     { icon: <FaGithub size={20} />, url: 'https://github.com/ChrornPhanith', name: 'GitHub' },
     { icon: <FaLinkedin size={20} />, url: 'https://www.linkedin.com/in/chrorn-phanith-04256836b', name: 'LinkedIn' },
     { icon: <FaFacebook size={20} />, url: 'https://web.facebook.com/chrorn.phanith', name: 'Facebook' },
-    { icon: <FaTelegram size={20} />, url: 'https://t.me/phanithh2428', name: 'Telegram' },
+    { icon: <FaTelegram size={20} />, url: 'https://t.me/nithcoder', name: 'Telegram' },
   ]
 
   const quickLinks = [

@@ -10,7 +10,7 @@ const Hero = () => {
     { icon: <FaGithub size={20} />, url: 'https://github.com/ChrornPhanith' },
     { icon: <FaLinkedin size={20} />, url: 'https://www.linkedin.com/in/chrorn-phanith-04256836b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app' },
     { icon: <FaFacebook size={20} />, url: 'https://web.facebook.com/chrorn.phanith' },
-    { icon: <FaTelegram size={20} />, url: 'https://t.me/phanithh2428' },
+    { icon: <FaTelegram size={20} />, url: 'https://t.me/nithcoder' },
   ]
 
   const titles = ["Web Developer", "Student", "Problem Solver", "Programmer"]
@@ -79,18 +79,10 @@ const Hero = () => {
               >
                 Contact Me
               </motion.a>
-              <motion.a
-                whileHover={{ scale: 1.05 }}
-                whileTap={{ scale: 0.95 }}
-                href="/public/ChrornPhanith_CV.pdf" // This points to public/ChrornPhanith_CV.pdf
-                download="ChrornPhanith_CV.pdf" // This sets the downloaded filename
-                className="flex items-center gap-2 border border-cyan-400 text-cyan-400 px-6 py-3 rounded-lg font-medium hover:bg-cyan-400/10 transition-all"
-              >
-                <FaFileDownload /> Download CV
-              </motion.a>
+
             </div>
           </motion.div>
-{/* <h1>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolorem expedita suscipit minus odit accusantium. Exercitationem, atque! Esse vel, magnam doloribus voluptas, illo voluptatem dolorem sed incidunt quod minus, voluptatibus repellat.</h1> */}
+          {/* <h1>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolorem expedita suscipit minus odit accusantium. Exercitationem, atque! Esse vel, magnam doloribus voluptas, illo voluptatem dolorem sed incidunt quod minus, voluptatibus repellat.</h1> */}
           <motion.div
             initial={{ opacity: 0, scale: 0.8 }}
             animate={{ opacity: 1, scale: 1 }}
@@ -129,7 +121,7 @@ const Hero = () => {
                   repeat: Infinity,
                   ease: 'easeInOut',
                 }}
-                className="absolute -top-10 -left-10 w-20 h-20 rounded-full bg-purple-500/20 blur-xl"
+                className="absolute -top-10 -left-10 w-20 h-20 rounded-full bg-purple-500/20 blur-xl pointer-events-none"
               ></motion.div>
               <motion.div
                 animate={{ y: [0, 15, 0] }}
@@ -139,7 +131,7 @@ const Hero = () => {
                   ease: 'easeInOut',
                   delay: 1,
                 }}
-                className="absolute -bottom-10 -right-10 w-24 h-24 rounded-full bg-cyan-500/20 blur-xl"
+                className="absolute -bottom-10 -right-10 w-24 h-24 rounded-full bg-cyan-500/20 blur-xl pointer-events-none"
               ></motion.div>
             </div>
           </motion.div>

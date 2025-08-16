@@ -80,24 +80,7 @@ const Projects = () => {
                     </span>
                   ))}
                 </div>
-                <div className="flex space-x-4">
-                  <a
-                    href={project.github}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center text-gray-400 hover:text-cyan-400 transition-colors"
-                  >
-                    <FiGithub className="mr-2" /> Code
-                  </a>
-                  <a
-                    href={project.live}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center text-gray-400 hover:text-cyan-400 transition-colors"
-                  >
-                    <FiExternalLink className="mr-2" /> Live Demo
-                  </a>
-                </div>
+           
               </div>
             </motion.div>
           ))}
